@@ -1,0 +1,108 @@
+body {
+    background: url(img12345/1111111111111111111.jpeg) no-repeat;
+    background-size: cover;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 50px;
+}
+
+.div1 {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+}
+
+.div1 li:hover {
+    text-decoration: underline;
+}
+            
+.search input {
+    padding: 5px 10px;
+    width: 200px;
+}
+
+.card {
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+}   
+
+.img {
+     width: 600px;
+   height: auto;
+}
+
+.img img {
+    width: 100%;
+}
+
+.div5 {
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.div5 input {
+    width: 350px;
+    font-size: 20px;
+    border: none;
+    border-bottom: 2px solid black;
+    outline: none;
+    padding: 5px;
+    margin-left: 250px;
+}
+
+button {
+    width: 200px;
+    padding: 10px;
+    color: white;
+    background: black;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 250px;
+}
+
+.mamz {
+    font-size: 40px;
+    margin-left: 250px;
+}
+
+.fl {
+    font-size: 20px;
+    margin-left: 250px;
+}
+
+footer {
+    display: flex;
+    background: black;
+    color: white;
+    padding: 40px 30px;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.m1 {
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.m1 h2, .m1 h4 {
+    margin-bottom: 10px;
+}
